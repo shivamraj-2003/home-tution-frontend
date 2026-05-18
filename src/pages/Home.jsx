@@ -52,7 +52,7 @@ const Home = () => {
             <motion.h1
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
-              className="text-5xl md:text-7xl font-extrabold text-slate-900 dark:bg-text-white tracking-tight leading-tight"
+              className="text-5xl md:text-7xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight"
             >
               Find the Perfect <br />
               <span className="bg-gradient-to-r from-primary-600 to-blue-600 bg-clip-text text-transparent">
@@ -80,7 +80,7 @@ const Home = () => {
             >
               <Link
                 to="/register?role=student"
-                className="group flex items-center justify-center bg-primary-600 px-8 py-4 rounded-2xl font-bold text-lg hover:bg-primary-700 transition-all shadow-xl shadow-primary-500/20 hover:shadow-primary-500/40"
+                className="group flex items-center justify-center bg-purple-600 text-white px-8 py-4 rounded-2xl font-bold text-lg hover:bg-purple-700 transition-all shadow-xl shadow-purple-500/20 hover:shadow-purple-500/40"
               >
                 Find a Tutor
                 <ArrowRight
@@ -90,7 +90,7 @@ const Home = () => {
               </Link>
               <Link
                 to="/register?role=teacher"
-                className="flex items-center justify-center dark:bg-text-white border-2 border-slate-200 dark:border-slate-800 px-8 py-4 rounded-2xl font-bold text-lg hover:border-primary-600 dark:hover:border-primary-500 transition-all hover:shadow-lg"
+                className="flex items-center justify-center text-slate-900 dark:text-white border-2 border-slate-200 dark:border-slate-800 px-8 py-4 rounded-2xl font-bold text-lg hover:border-purple-600 dark:hover:border-purple-500 transition-all hover:shadow-lg"
               >
                 Become a Tutor
               </Link>
@@ -102,7 +102,7 @@ const Home = () => {
       {/* Stats Section */}
       <section className="py-16 relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-text-white dark:bg-slate-900 rounded-[2.5rem] p-12 border border-slate-100 dark:border-slate-800 shadow-xl shadow-slate-200/50 dark:shadow-none">
+          <div className="bg-white dark:bg-slate-900 rounded-[2.5rem] p-12 border border-slate-100 dark:border-slate-800 shadow-xl shadow-slate-200/50 dark:shadow-none">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-12">
               <div className="text-center">
                 <div className="text-4xl md:text-5xl font-black text-primary-600 dark:text-primary-500">
@@ -145,7 +145,7 @@ const Home = () => {
       <section className="py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-20">
-            <h2 className="text-4xl font-bold text-slate-900 dark:bg-text-white">
+            <h2 className="text-4xl font-bold text-slate-900 dark:text-white">
               Why Choose TuitionFlow?
             </h2>
             <p className="text-slate-500 dark:text-slate-400 mt-4 text-lg">
@@ -193,7 +193,7 @@ const Home = () => {
                 >
                   {feature.icon}
                 </div>
-                <h3 className="text-2xl font-bold mb-4 text-slate-900 dark:bg-text-white">
+                <h3 className="text-2xl font-bold mb-4 text-slate-900 dark:text-white">
                   {feature.title}
                 </h3>
                 <p className="text-slate-700 dark:text-slate-400 leading-relaxed text-lg">
@@ -208,7 +208,7 @@ const Home = () => {
       {/* CTA Section */}
       <section className="py-24 px-4">
         <div className="max-w-5xl mx-auto bg-primary-600 rounded-[3rem] p-12 md:p-20 text-center relative overflow-hidden shadow-2xl shadow-primary-600/20">
-          <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-64 h-64 bg-text-white/10 rounded-full blur-3xl"></div>
+          <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-64 h-64 bg-white/10 rounded-full blur-3xl"></div>
           <div className="relative z-10">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
               Ready to start your learning journey?
@@ -220,7 +220,7 @@ const Home = () => {
             <div className="flex flex-col sm:flex-row justify-center gap-4">
               <Link
                 to="/register"
-                className="text-primary-600 px-10 py-4 rounded-2xl font-bold text-lg hover:bg-primary-50 transition-colors"
+                className="bg-white text-purple-600 px-10 py-4 rounded-2xl font-bold text-lg hover:bg-purple-50 transition-colors"
               >
                 Get Started Now
               </Link>
@@ -230,7 +230,7 @@ const Home = () => {
       </section>
 
       {/* Footer */}
-      <footer className="bg-text-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 py-16 transition-colors duration-300">
+      <footer className="bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 py-16 transition-colors duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-3xl font-black text-primary-600 dark:text-primary-500 mb-6 md:mb-0">

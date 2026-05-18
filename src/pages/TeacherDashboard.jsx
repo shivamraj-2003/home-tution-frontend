@@ -70,7 +70,7 @@ const TeacherOverview = () => {
       className="space-y-10"
     >
       <header>
-        <h1 className="text-3xl font-bold text-slate-900 dark:bg-text-white">
+        <h1 className="text-3xl font-bold text-slate-900 dark:text-white">
           Teacher Dashboard
         </h1>
         <p className="text-slate-500 dark:text-slate-400 mt-2">
@@ -82,7 +82,7 @@ const TeacherOverview = () => {
         {statCards.map((stat, idx) => (
           <div
             key={idx}
-            className="bg-text-white dark:bg-slate-900 p-8 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-all"
+            className="bg-white dark:bg-slate-900 p-8 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-all"
           >
             <div className="w-12 h-12 bg-slate-50 dark:bg-slate-800 rounded-2xl flex items-center justify-center mb-6">
               {stat.icon}
@@ -97,8 +97,8 @@ const TeacherOverview = () => {
         ))}
       </div>
 
-      <div className="bg-gradient-to-br from-primary-600 to-blue-700 rounded-[2.5rem] p-10 bg-text-white relative overflow-hidden shadow-xl shadow-primary-500/20">
-        <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-64 h-64 bg-text-white/10 rounded-full blur-3xl"></div>
+      <div className="bg-gradient-to-br from-primary-600 to-blue-700 rounded-[2.5rem] p-10 text-white relative overflow-hidden shadow-xl shadow-primary-500/20">
+        <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-64 h-64 bg-white/10 rounded-full blur-3xl"></div>
         <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
           <div>
             <h2 className="text-2xl font-bold mb-2">Find Your Next Student</h2>
@@ -110,7 +110,7 @@ const TeacherOverview = () => {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="bg-text-white text-primary-600 px-8 py-4 rounded-2xl font-bold hover:bg-primary-50 transition-colors shadow-lg"
+            className="bg-white text-primary-600 px-8 py-4 rounded-2xl font-bold hover:bg-primary-50 transition-colors shadow-lg"
           >
             Start Searching
           </motion.button>

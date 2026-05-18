@@ -81,7 +81,7 @@ function App() {
               position="top-right"
               toastOptions={{
                 className:
-                  "dark:bg-slate-900 dark:bg-text-white dark:border dark:border-slate-800",
+                  "dark:bg-slate-900 dark:text-white dark:border dark:border-slate-800",
               }}
             />
           </div>

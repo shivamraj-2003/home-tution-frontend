@@ -34,7 +34,7 @@ const DashboardSidebar = ({ role }) => {
   const links = role === "student" ? studentLinks : teacherLinks;
 
   return (
-    <div className="w-72 bg-text-white dark:bg-slate-900 border-r border-slate-100 dark:border-slate-800 h-[calc(100vh-64px)] sticky top-16 hidden lg:flex flex-col p-6 transition-colors duration-300 ml-0">
+    <div className="w-72 bg-white dark:bg-slate-900 border-r border-slate-100 dark:border-slate-800 h-[calc(100vh-64px)] sticky top-16 hidden lg:flex flex-col p-6 transition-colors duration-300 ml-0">
       <div className="flex-1 space-y-2">
         {links.map((link) => {
           const Icon = link.icon;
@@ -45,7 +45,7 @@ const DashboardSidebar = ({ role }) => {
               to={link.path}
               className={`flex items-center space-x-3 px-4 py-3.5 rounded-2xl font-bold transition-all duration-200 ${
                 isActive
-                  ? "bg-primary-600 bg-text-white shadow-lg shadow-primary-500/20"
+                  ? "bg-purple-600 text-white shadow-lg shadow-purple-500/20"
                   : "text-slate-500 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-primary-600 dark:hover:text-primary-400"
               }`}
             >

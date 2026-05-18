@@ -64,7 +64,7 @@ const TeacherProfileEdit = () => {
   };
 
   const inputClasses =
-    "w-full pl-11 pr-4 py-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none transition text-slate-900 dark:bg-text-white";
+    "w-full pl-11 pr-4 py-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 focus:ring-2 focus:ring-purple-500 focus:border-transparent outline-none transition text-slate-900 dark:text-white";
   const labelClasses =
     "block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2 ml-1";
   const iconClasses =
@@ -76,9 +76,9 @@ const TeacherProfileEdit = () => {
       animate={{ opacity: 1, y: 0 }}
       className="max-w-3xl"
     >
-      <div className="bg-text-white dark:bg-slate-900 p-8 md:p-10 rounded-[2.5rem] border border-slate-100 dark:border-slate-800 shadow-xl shadow-slate-200/50 dark:shadow-none transition-colors duration-300">
+      <div className="bg-white dark:bg-slate-900 p-8 md:p-10 rounded-[2.5rem] border border-slate-100 dark:border-slate-800 shadow-xl shadow-slate-200/50 dark:shadow-none transition-colors duration-300">
         <header className="mb-10">
-          <h2 className="text-3xl font-bold text-slate-900 dark:bg-text-white">
+          <h2 className="text-3xl font-bold text-slate-900 dark:text-white">
             Professional Profile
           </h2>
           <p className="text-slate-500 dark:text-slate-400 mt-2">
@@ -213,7 +213,7 @@ const TeacherProfileEdit = () => {
           <button
             type="submit"
             disabled={isSaving}
-            className="w-full bg-primary-600 bg-text-white py-4 rounded-2xl font-bold text-lg hover:bg-primary-700 transition-all shadow-lg shadow-primary-500/20 active:scale-[0.98] disabled:opacity-70 flex items-center justify-center space-x-2"
+            className="w-full bg-purple-600 text-white py-4 rounded-2xl font-bold text-lg hover:bg-purple-700 transition-all shadow-lg shadow-purple-500/20 active:scale-[0.98] disabled:opacity-70 flex items-center justify-center space-x-2"
           >
             {isSaving ? (
               <div className="w-6 h-6 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>

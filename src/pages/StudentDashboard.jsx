@@ -34,13 +34,13 @@ const StudentOverview = () => {
       label: "Total Requests",
       value: "1",
       icon: <FileText className="text-blue-500" size={20} />,
-      color: "text-slate-900 dark:bg-text-white",
+      color: "text-slate-900 dark:text-white",
     },
     {
       label: "Pending Reviews",
       value: "0",
       icon: <Clock className="text-amber-500" size={20} />,
-      color: "text-slate-900 dark:bg-text-white",
+      color: "text-slate-900 dark:text-white",
     },
   ];
 
@@ -51,7 +51,7 @@ const StudentOverview = () => {
       className="space-y-10"
     >
       <header>
-        <h1 className="text-3xl font-bold text-slate-900 dark:bg-text-white">
+        <h1 className="text-3xl font-bold text-slate-900 dark:text-white">
           Welcome, Student
         </h1>
         <p className="text-slate-500 dark:text-slate-400 mt-2">
@@ -63,7 +63,7 @@ const StudentOverview = () => {
         {stats.map((stat, idx) => (
           <div
             key={idx}
-            className="bg-text-white dark:bg-slate-900 p-6 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm transition-all hover:shadow-md"
+            className="bg-white dark:bg-slate-900 p-6 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm transition-all hover:shadow-md"
           >
             <div className="flex items-center justify-between mb-4">
               <div className="p-2 bg-slate-50 dark:bg-slate-800 rounded-xl">
@@ -80,8 +80,8 @@ const StudentOverview = () => {
         ))}
       </div>
 
-      <div className="bg-text-white dark:bg-slate-900 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm p-8">
-        <h2 className="text-xl font-bold text-slate-900 dark:bg-text-white mb-6">
+      <div className="bg-white dark:bg-slate-900 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm p-8">
+        <h2 className="text-xl font-bold text-slate-900 dark:text-white mb-6">
           Recent Activity
         </h2>
         <div className="space-y-6">
@@ -90,7 +90,7 @@ const StudentOverview = () => {
               <User size={18} />
             </div>
             <div>
-              <p className="font-semibold text-slate-900 dark:bg-text-white">
+              <p className="font-semibold text-slate-900 dark:text-white">
                 Profile Updated
               </p>
               <p className="text-slate-500 dark:text-slate-400 text-sm">

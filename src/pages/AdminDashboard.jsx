@@ -9,7 +9,7 @@ const AdminDashboard = () => {
     <div className="min-h-screen bg-slate-50 dark:bg-slate-950 transition-colors duration-300">
       <Navbar />
       <div className="flex max-w-7xl mx-auto">
-        <div className="w-64 bg-text-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 h-[calc(100vh-64px)] sticky top-16 hidden md:flex flex-col p-6 transition-colors duration-300">
+        <div className="w-64 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 h-[calc(100vh-64px)] sticky top-16 hidden md:flex flex-col p-6 transition-colors duration-300">
           <div className="flex-1 space-y-2">
             <Link
               to="/admin"
@@ -65,19 +65,19 @@ const AdminOverview = () => {
 
   return (
     <div className="space-y-10">
-      <h1 className="text-3xl font-bold text-slate-900 dark:bg-text-white">
+      <h1 className="text-3xl font-bold text-slate-900 dark:text-white">
         Admin Overview
       </h1>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-        <div className="bg-text-white dark:bg-slate-900 p-8 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-all">
+        <div className="bg-white dark:bg-slate-900 p-8 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-all">
           <p className="text-slate-500 dark:text-slate-400 font-bold text-sm uppercase tracking-widest mb-2">
             Total Users
           </p>
-          <p className="text-4xl font-black text-slate-900 dark:bg-text-white">
+          <p className="text-4xl font-black text-slate-900 dark:text-white">
             {stats.total_users}
           </p>
         </div>
-        <div className="bg-text-white dark:bg-slate-900 p-8 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-all">
+        <div className="bg-white dark:bg-slate-900 p-8 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-all">
           <p className="text-slate-500 dark:text-slate-400 font-bold text-sm uppercase tracking-widest mb-2">
             Students
           </p>
@@ -85,7 +85,7 @@ const AdminOverview = () => {
             {stats.total_students}
           </p>
         </div>
-        <div className="bg-text-white dark:bg-slate-900 p-8 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-all">
+        <div className="bg-white dark:bg-slate-900 p-8 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-all">
           <p className="text-slate-500 dark:text-slate-400 font-bold text-sm uppercase tracking-widest mb-2">
             Teachers
           </p>
@@ -93,7 +93,7 @@ const AdminOverview = () => {
             {stats.total_teachers}
           </p>
         </div>
-        <div className="bg-text-white dark:bg-slate-900 p-8 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-all">
+        <div className="bg-white dark:bg-slate-900 p-8 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-all">
           <p className="text-slate-500 dark:text-slate-400 font-bold text-sm uppercase tracking-widest mb-2">
             Payments
           </p>
@@ -118,10 +118,10 @@ const AdminUsers = () => {
 
   return (
     <div className="space-y-8">
-      <h2 className="text-3xl font-bold text-slate-900 dark:bg-text-white">
+      <h2 className="text-3xl font-bold text-slate-900 dark:text-white">
         Manage Users
       </h2>
-      <div className="bg-text-white dark:bg-slate-900 rounded-[2.5rem] border border-slate-100 dark:border-slate-800 shadow-sm overflow-hidden transition-all">
+      <div className="bg-white dark:bg-slate-900 rounded-[2.5rem] border border-slate-100 dark:border-slate-800 shadow-sm overflow-hidden transition-all">
         <div className="overflow-x-auto">
           <table className="w-full text-left border-collapse">
             <thead>
@@ -192,10 +192,10 @@ const AdminPayments = () => {
 
   return (
     <div className="space-y-8">
-      <h2 className="text-3xl font-bold text-slate-900 dark:bg-text-white">
+      <h2 className="text-3xl font-bold text-slate-900 dark:text-white">
         Payment History
       </h2>
-      <div className="bg-text-white dark:bg-slate-900 rounded-[2.5rem] border border-slate-100 dark:border-slate-800 shadow-sm overflow-hidden transition-all">
+      <div className="bg-white dark:bg-slate-900 rounded-[2.5rem] border border-slate-100 dark:border-slate-800 shadow-sm overflow-hidden transition-all">
         <div className="overflow-x-auto">
           <table className="w-full text-left border-collapse">
             <thead>
@@ -227,7 +227,7 @@ const AdminPayments = () => {
                     {payment.teacher_id}
                   </td>
                   <td className="px-8 py-6">
-                    <span className="text-lg font-black text-slate-900 dark:bg-text-white">
+                    <span className="text-lg font-black text-slate-900 dark:text-white">
                       {payment.amount}
                     </span>
                   </td>
